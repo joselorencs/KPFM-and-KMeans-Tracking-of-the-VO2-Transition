@@ -2,7 +2,7 @@
 
 Code accompanying the article:
 
-> J.L. Calderón, M. Ramírez-del-Solar, M. Domínguez. *Combining Kelvin Probe Force Microscopy and Machine Learning to Quantitatively Track Metallic Domain Evolution Across the VO₂ Insulator-to-Metal Transition.* Microscopy and Microanalysis (submitted).
+> J.L. Calderón, M. Ramírez-del-Solar, M. Domínguez. *Combining Kelvin Probe Force Microscopy and Machine Learning to Quantitatively Track Metallic Domain Evolution Across the VO₂ Insulator-to-Metal Transition.* Microscopy and Microanalysis.
 
 The notebooks segment frequency-modulated KPFM (FM-KPFM) contact potential difference (CPD) maps of VO₂ thin films with unsupervised K-means clustering, and quantify the nucleation, growth, coalescence and percolation of metallic domains during heating.
 
@@ -32,13 +32,6 @@ The notebooks run directly in **Google Colab**, where missing packages are insta
 - **K-means masks** (`<map>_cluster_<k>.npy`) exported by the K-means notebook, for the complementary analyses.
 
 All maps are displayed with the same orientation as in Gwyddion (row 0 at the top).
-
-## Usage
-
-1. Open `VO2_KPFM_Potential_KMeans_Colab_EN.ipynb` and run CELL 1 → 2 → 3.1 (train) or CELL 1 → 3.2 (load a saved `.joblib` model), then CELL 4 (segmentation) and the analysis cells.
-2. Export the cluster masks (CELL 5) and use them in `VO2_KPFM_complementary_analysis.ipynb`.
-
-The model used in the article was trained with two clusters on nine CPD maps (64–77 °C), using 100,000 pixels, the absolute CPD as the only feature, scaling to the 2nd–98th percentiles, `n_init = 20` and `random_state = 42`.
 
 ## Citation
 
