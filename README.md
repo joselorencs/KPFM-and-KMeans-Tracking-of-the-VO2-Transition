@@ -10,9 +10,9 @@ The notebooks segment frequency-modulated KPFM (FM-KPFM) contact potential diffe
 
 | Notebook | Description |
 |---|---|
-| `VO2_KPFM_Potential_KMeans_Colab_EN.ipynb` | Trains (or loads) a K-means model on CPD maps exported from Gwyddion (`.gsf`), segments the maps into insulating and metallic domains, and computes the domain descriptors: area fraction, number of domains, mean domain area and largest-domain fraction. It also exports the cluster masks (`.npy`), CPD statistics per cluster and temperature, cluster fraction vs. distance to the grain boundary, and distance-to-grain-boundary maps. |
-| `VO2_KPFM_complementary_analysis.ipynb` | Complementary analyses that use the K-means masks as input: Otsu segmentation of the CPD maps for comparison with K-means, distance-to-grain-boundary maps from watershed grain masks, K-means and manual CPD thresholds overlaid on distance maps, and the grain-resolved overlay of metallic domains on the topography. |
-| `VO2_KPFM_fractal_analysis.ipynb` | Fractal (perimeter–area) analysis of the minority-phase domains in the K-means masks: perimeter–area exponent α and fractal dimension D_H = 2α per temperature and pooled per phase, with bootstrap confidence intervals and a sensitivity analysis (minimum domain area, perimeter estimator, median filtering). |
+| `Kmeans.ipynb` | Trains (or loads) a K-means model on CPD maps exported from Gwyddion (`.gsf`), segments the maps into insulating and metallic domains, and computes the domain descriptors: area fraction, number of domains, mean domain area and largest-domain fraction. It also exports the cluster masks (`.npy`), CPD statistics per cluster and temperature, cluster fraction vs. distance to the grain boundary, and distance-to-grain-boundary maps. |
+| `Data analysis.ipynb` | Complementary analyses that use the K-means masks as input: Otsu segmentation of the CPD maps for comparison with K-means, distance-to-grain-boundary maps from watershed grain masks, K-means and manual CPD thresholds overlaid on distance maps, and the grain-resolved overlay of metallic domains on the topography. |
+| `Fractal analysis.ipynb` | Fractal (perimeter–area) analysis of the minority-phase domains in the K-means masks: perimeter–area exponent α and fractal dimension D_H = 2α per temperature and pooled per phase, with bootstrap confidence intervals and a sensitivity analysis (minimum domain area, perimeter estimator, median filtering). |
 
 Each notebook starts with a table describing all its cells and the order in which to run them.
 
