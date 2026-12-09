@@ -1,4 +1,4 @@
-# KPFM + Machine Learning: metallic domain evolution across the VO₂ insulator-to-metal transition
+# KPFM and K-Means Tracking of the VO2 Transition
 
 Code accompanying the article:
 
